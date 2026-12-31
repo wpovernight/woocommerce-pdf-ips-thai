@@ -5,7 +5,7 @@
  * Requires PHP:     8.1
  * Plugin URI:       http://www.wpovernight.com
  * Description:      Adds Thai font (Norasi) to PDF Invoices & Packing Slips for WooCommerce
- * Version:          1.0.1
+ * Version:          1.1.0
  * Update URI:       https://github.com/wpovernight/woocommerce-pdf-ips-thai
  * Author:           WP Overnight
  * Author URI:       http://www.wpovernight.com
